@@ -1,0 +1,13 @@
+# Query: create project
+# ContextLines: 1
+
+2 results - 1 file
+
+frontend\src\pages\Home.jsx:
+  191          <div className="flex items-center">
+  192:           <button onClick={() => { setIsCreateModelShow(true) }} className="btnNormal bg-blue-500 transition-all hover:bg-blue-600">Create Project</button>
+  193          </div>
+
+  253            <div className="modelBox flex flex-col items-start rounded-xl p-[20px] w-[25vw] h-[auto] bg-[#0F0E0E]">
+  254:             <h3 className='text-xl font-bold text-center'>Create Project</h3>
+  255              <div className="inputBox">
